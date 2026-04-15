@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reserve Your Drift | Nimbus Heights Boutique Hotel</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans overflow-x-hidden">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-white/70 backdrop-blur-md border-b border-white/20">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-2xl font-light tracking-widest uppercase">Nimbus <span class="font-bold">Heights</span></div>
+            <div class="space-x-8 hidden md:flex items-center">
+                <a href="index.html" class="hover:text-blue-500 transition-colors">Aura</a>
+                <a href="amenities.html" class="hover:text-blue-500 transition-colors">Atmospherics</a>
+                <a href="booking.html" class="px-4 py-2 bg-blue-400 text-white rounded-full hover:bg-blue-500 transition-all">Book Your Drift</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="relative h-[40vh] flex items-center justify-center overflow-hidden">
+        <img src="https://images.pexels.com/photos/13592397/pexels-photo-13592397.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="High altitude view" class="absolute inset-0 w-full h-full object-cover">
+        <div class="absolute inset-0 bg-blue-900/30"></div>
+        <h1 class="relative text-5xl md:text-6xl font-thin text-white tracking-tighter text-center px-4">Begin Your Condensation</h1>
+    </header>
+
+    <!-- Booking Form Section -->
+    <main class="max-w-4xl mx-auto px-6 py-16 -mt-20 relative z-10">
+        <div class="bg-white/90 backdrop-blur-xl shadow-2xl rounded-3xl p-8 md:p-12 border border-white">
+            <form id="booking-form" class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                
+                <!-- Entity Details -->
+                <div class="space-y-6">
+                    <h2 class="text-2xl font-semibold border-b border-slate-200 pb-2">Vapor Profile</h2>
+                    
+                    <div>
+                        <label class="block text-sm font-medium text-slate-500 mb-2 uppercase tracking-wide">Entity Designation</label>
+                        <input type="text" placeholder="e.g. Cirrus-7" class="w-full px-4 py-3 bg-slate-100 border-none rounded-xl focus:ring-2 focus:ring-blue-400 outline-none transition-all">
+                    </div>
+
+                    <div>
+                        <label class="block text-sm font-medium text-slate-500 mb-2 uppercase tracking-wide">Vapor Classification</label>
+                        <select class="w-full px-4 py-3 bg-slate-100 border-none rounded-xl focus:ring-2 focus:ring-blue-400 outline-none transition-all">
+                            <option>High-Altitude Cirrus</option>
+                            <option>Mid-Level Altocumulus</option>
+                            <option>Low-Level Stratus</option>
+                            <option>Lenticular Entity</option>
+                            <option>Supercell Spirit</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <label class="block text-sm font-medium text-slate-500 mb-2 uppercase tracking-wide">Preferred Dew Point (°C)</label>
+                        <input type="range" min="-50" max="30" value="0" class="w-full h-2 bg-blue-200 rounded-lg appearance-none cursor-pointer accent-blue-500">
+                    </div>
+                </div>
+
+                <!-- Stay Details -->
+                <div class="space-y-6">
+                    <h2 class="text-2xl font-semibold border-b border-slate-200 pb-2">Flight Plan</h2>
+                    
+                    <div>
+                        <label class="block text-sm font-medium text-slate-500 mb-2 uppercase tracking-wide">Drift Commencement</label>
+                        <input type="date" class="w-full px-4 py-3 bg-slate-100 border-none rounded-xl focus:ring-2 focus:ring-blue-400 outline-none transition-all">
+                    </div>
+
+                    <div>
+                        <label class="block text-sm font-medium text-slate-500 mb-2 uppercase tracking-wide">Dispersal Date</label>
+                        <input type="date" class="w-full px-4 py-3 bg-slate-100 border-none rounded-xl focus:ring-2 focus:ring-blue-400 outline-none transition-all">
+                    </div>
+
+                    <div>
+                        <label class="block text-sm font-medium text-slate-500 mb-2 uppercase tracking-wide">Altimeter Preference (ft)</label>
+                        <select class="w-full px-4 py-3 bg-slate-100 border-none rounded-xl focus:ring-2 focus:ring-blue-400 outline-none transition-all">
+                            <option>10,000 - The Mist Meadows</option>
+                            <option>25,000 - The Jetstream Suites</option>
+                            <option>40,000 - The Stratosphere Penthouse</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- Specialized Services -->
+                <div class="md:col-span-2 space-y-6 pt-6">
+                    <h2 class="text-2xl font-semibold border-b border-slate-200 pb-2">Enhanced Molecular Treatments</h2>
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                        <label class="flex items-center p-4 bg-blue-50 rounded-2xl cursor-pointer hover:bg-blue-100 transition-colors border border-blue-100">
+                            <input type="checkbox" class="w-5 h-5 text-blue-500 rounded focus:ring-blue-400">
+                            <span class="ml-3 text-sm font-medium text-blue-800">Ozone-Infused Bath</span>
+                        </label>
+                        <label class="flex items-center p-4 bg-blue-50 rounded-2xl cursor-pointer hover:bg-blue-100 transition-colors border border-blue-100">
+                            <input type="checkbox" class="w-5 h-5 text-blue-500 rounded focus:ring-blue-400">
+                            <span class="ml-3 text-sm font-medium text-blue-800">Wind-Current Massage</span>
+                        </label>
+                        <label class="flex items-center p-4 bg-blue-50 rounded-2xl cursor-pointer hover:bg-blue-100 transition-colors border border-blue-100">
+                            <input type="checkbox" class="w-5 h-5 text-blue-500 rounded focus:ring-blue-400">
+                            <span class="ml-3 text-sm font-medium text-blue-800">Silver Iodide Seeding</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="md:col-span-2 pt-8">
+                    <button type="submit" class="w-full py-5 bg-gradient-to-r from-blue-400 to-indigo-400 text-white text-xl font-bold rounded-2xl shadow-lg hover:shadow-blue-200 hover:-translate-y-1 transition-all">
+                        Confirm Molecular Reservation
+                    </button>
+                    <p class="text-center text-slate-400 text-xs mt-4 italic">By clicking, you agree to our Anti-Precipitation Liability Waiver.</p>
+                </div>
+            </form>
+        </div>
+    </main>
+
+    <!-- Side Decoration Images -->
+    <section class="max-w-7xl mx-auto px-6 py-20">
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+            <img src="https://images.pexels.com/photos/4577838/pexels-photo-4577838.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Atmospheric detail" class="rounded-2xl h-48 w-full object-cover grayscale hover:grayscale-0 transition-all duration-700">
+            <img src="https://images.pexels.com/photos/11518774/pexels-photo-11518774.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Atmospheric detail" class="rounded-2xl h-48 w-full object-cover grayscale hover:grayscale-0 transition-all duration-700">
+            <img src="https://images.pexels.com/photos/7538386/pexels-photo-7538386.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Atmospheric detail" class="rounded-2xl h-48 w-full object-cover grayscale hover:grayscale-0 transition-all duration-700">
+            <img src="https://images.pexels.com/photos/34771778/pexels-photo-34771778.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Atmospheric detail" class="rounded-2xl h-48 w-full object-cover grayscale hover:grayscale-0 transition-all duration-700">
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 text-slate-400 py-12">
+        <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center">
+            <div class="mb-8 md:mb-0">
+                <div class="text-white text-xl font-bold uppercase tracking-widest mb-2">Nimbus Heights</div>
+                <p class="text-sm">Located at 35,000 feet above the Pacific Gyre.</p>
+            </div>
+            <div class="flex space-x-12 text-sm">
+                <a href="index.html" class="hover:text-white transition-colors">The Void</a>
+                <a href="amenities.html" class="hover:text-white transition-colors">The Mist</a>
+                <a href="booking.html" class="hover:text-white transition-colors">The Link</a>
+            </div>
+        </div>
+        <div class="text-center mt-12 text-xs opacity-50">
+            &copy; 2024 Nimbus Heights Boutique Hotel. No rain allowed on premises.
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
